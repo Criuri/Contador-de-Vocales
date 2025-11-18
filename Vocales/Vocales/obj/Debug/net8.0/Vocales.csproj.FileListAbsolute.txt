@@ -1,0 +1,14 @@
+C:\Proyectos\Vocales\Vocales\bin\Debug\net8.0\Vocales.exe
+C:\Proyectos\Vocales\Vocales\bin\Debug\net8.0\Vocales.deps.json
+C:\Proyectos\Vocales\Vocales\bin\Debug\net8.0\Vocales.runtimeconfig.json
+C:\Proyectos\Vocales\Vocales\bin\Debug\net8.0\Vocales.dll
+C:\Proyectos\Vocales\Vocales\bin\Debug\net8.0\Vocales.pdb
+C:\Proyectos\Vocales\Vocales\obj\Debug\net8.0\Vocales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Vocales\Vocales\obj\Debug\net8.0\Vocales.AssemblyInfoInputs.cache
+C:\Proyectos\Vocales\Vocales\obj\Debug\net8.0\Vocales.AssemblyInfo.cs
+C:\Proyectos\Vocales\Vocales\obj\Debug\net8.0\Vocales.csproj.CoreCompileInputs.cache
+C:\Proyectos\Vocales\Vocales\obj\Debug\net8.0\Vocales.dll
+C:\Proyectos\Vocales\Vocales\obj\Debug\net8.0\refint\Vocales.dll
+C:\Proyectos\Vocales\Vocales\obj\Debug\net8.0\Vocales.pdb
+C:\Proyectos\Vocales\Vocales\obj\Debug\net8.0\Vocales.genruntimeconfig.cache
+C:\Proyectos\Vocales\Vocales\obj\Debug\net8.0\ref\Vocales.dll
